@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>坦克大战 - Tank Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game-wrapper">
+    <h1>🎮 坦克大战</h1>
+
+    <div id="game-container">
+      <canvas id="gameCanvas" width="520" height="520"></canvas>
+
+      <div id="hud">
+        <div class="hud-item">
+          <span class="hud-label">🏆 得分</span>
+          <span class="hud-value" id="scoreDisplay">0</span>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">❤️ 生命</span>
+          <span class="hud-value" id="livesDisplay">3</span>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">👾 剩余敌人</span>
+          <span class="hud-value" id="enemiesDisplay">20</span>
+        </div>
+        <div class="hud-item">
+          <span class="hud-label">🎯 关卡</span>
+          <span class="hud-value" id="levelDisplay">1</span>
+        </div>
+      </div>
+    </div>
+
+    <div id="controls">
+      <p><strong>操作说明:</strong> ↑ ↓ ← → 移动 | <strong>空格</strong> 开火 | <strong>Enter</strong> 开始/暂停</p>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
